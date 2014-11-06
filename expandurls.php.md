@@ -1,0 +1,1 @@
+call PluginRegistrarWebapp::registerPlugin and PluginRegistrarCrawler::registerCrawlerPlugin.
