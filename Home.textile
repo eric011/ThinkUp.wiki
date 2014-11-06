@@ -47,5 +47,7 @@ h3. API
 
 * "ThinkUp Post API documentation":http://thinkupapp.com/docs/userguide/api/index.html
 
+[[source-code-analysis-of-ThinkUp]]
+
 ***
 p. Thanks for your interest. It is nice to be nice.
