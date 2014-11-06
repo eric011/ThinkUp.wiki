@@ -5,7 +5,7 @@ Five sub directories:
   
 * controller: [[ExpandURLsPluginConfigurationController]], [[expandurls.php]]
   
-* model: Bitly, ExpandURLs, Flickr, URLExpander
+* model: [[BitlyAPIAccessor]], [[ExpandURLsPlugin]], [[FlickrAPIAccessor]], [[URLExpander]]
 
 * view: a template for account index
 
