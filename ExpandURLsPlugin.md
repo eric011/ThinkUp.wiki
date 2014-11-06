@@ -3,6 +3,10 @@ implements CrawlerPlugin
 
 ## crawl
 
+  This function will be called through Crawler interface. Flickr and Bitly API are managed by this function, not accessible to external classes, so they have different function names for expanding URL.
+
+### implement
+
 1. get link_limit for a crawler;
 2. get flickr api key;
 3. call expandOriginalURLs;
