@@ -1,8 +1,8 @@
 Mahesh Sankhala	
 Email address:
-maheshsainni@gmail.com 
+ 
 Irc name:
-msankhala
+
 
   		<b>RSS feed support to Thinktank or RSSCloud and PubSubHubBub support to thinktank </b>
 
